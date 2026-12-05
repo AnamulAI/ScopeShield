@@ -16,7 +16,7 @@ ScopeShield reads a freelancer's contract and a client chat thread, finds each r
    - **Client-supplied scripts** (Inspect) shows a pasted snippet that reads cookies and sends them to an outside domain.
 4. In **Needs change order**, click **View change order** on a card. You get the governing clause (Rerank), a drafted message and next step (Fill, marked AI-generated), and a claim check (Verify) before you can copy it.
 5. Click **Show request in thread**. The chat panel highlights the client's own sentence. Use **Replay**, **Skip to end** or **Restart** to watch the verdict chips appear.
-6. Optional: the **Brand identity** sample has an **Ask me** card, where the app asks one concrete question instead of guessing. **Run live** analyses your own text through the real API (daily caps apply; when they are reached the page offers Demo mode).
+6. Optional: the **Brand identity** sample has an **Ask me** card, where the app asks one concrete question instead of guessing. **Run live** analyzes your own text through the real API (daily caps apply; when they are reached the page offers Demo mode).
 
 ## Where each judging criterion is covered
 

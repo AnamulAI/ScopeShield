@@ -29,7 +29,7 @@ A fresh live analysis of the Fitness sample through the proxy, with credits read
 | One change order: Verify | 1 | 4 |
 | **Analysis plus one change order** | 18 | **56** |
 
-Credits are not constant. The same thread's analysis-only cost was **39** in this live run and **53** in the recorded run above (42 + 8 + 3), and earlier live runs on the deployed site measured 37 to 39. Fill cost 7 to 13 credits per call and Verify 4 to 6 in the runs we measured. Plan with a range, not a fixed price: a typical 17-message thread costs roughly 40 to 55 credits to analyse, plus about 15 to 20 credits for each change order you prepare (Fill and Verify together).
+Credits are not constant. The same thread's analysis-only cost was **39** in this live run and **53** in the recorded run above (42 + 8 + 3), and earlier live runs on the deployed site measured 37 to 39. Fill cost 7 to 13 credits per call and Verify 4 to 6 in the runs we measured. Plan with a range, not a fixed price: a typical 17-message thread costs roughly 40 to 55 credits to analyze, plus about 15 to 20 credits for each change order you prepare (Fill and Verify together).
 
 The recorded totals above are higher than an analysis-only run because the recording prepared a change order (Fill plus Verify) for every Needs-change-order and Ask-me item.
 
