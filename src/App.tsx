@@ -27,7 +27,7 @@ const Shield = () => (
 
 /** Demo mode must never reach the network: any live call fails with a clear message. */
 const demoClient = {
-  call: () => Promise.reject(new ClockedError("bad_request", "Demo mode makes no API calls. Switch to Run live to analyse your own text.")),
+  call: () => Promise.reject(new ClockedError("bad_request", "Demo mode makes no API calls. Switch to Run live to analyze your own text.")),
 } as unknown as ClockedClient;
 
 export default function App() {

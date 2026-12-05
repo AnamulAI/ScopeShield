@@ -34,7 +34,7 @@ Around that sits one calm "Safety and evidence" area: **Guard** screens the clie
 
 **Who it is for:** freelancers and small agencies who agree work in chat and email.
 
-**How to try it:** Demo mode replays recorded live Clocked results (four synthetic threads, including a "Pushy client" one that exercises Guard and the Promise check) and makes no API calls. Run live analyses your own text. All sample data is synthetic: made-up people and companies.
+**How to try it:** Demo mode replays recorded live Clocked results (four synthetic threads, including a "Pushy client" one that exercises Guard and the Promise check) and makes no API calls. Run live analyzes your own text. All sample data is synthetic: made-up people and companies.
 
 ## How ScopeShield uses Clocked
 
@@ -193,7 +193,7 @@ Design decision: the application owns the thresholds, not the model. That made t
 - **Hour estimates are rough.** They come from a model score mapped to bands (under 1 h, 2 to 6 h, 16 to 24 h, 40 h or more) and are not quotes. Money appears only if you type an hourly rate.
 - **Small, hand-written samples.** The four threads were written by us, so the eval and demo numbers say little about real threads.
 - **No accounts and no persistence.** Your decisions and results are not saved between visits. The daily caps on live mode are approximate.
-- **Guard is a detector, not a boundary.** It is an estimate; it can miss an attack or flag a harmless message, and a missing evidence passage is not proof of safety. Flagged text is withheld from the model, but the requests inside a flagged message are only analysed if you choose "Include anyway", and the other requests are then not re-judged. Withholding does not stop you reading the message yourself.
+- **Guard is a detector, not a boundary.** It is an estimate; it can miss an attack or flag a harmless message, and a missing evidence passage is not proof of safety. Flagged text is withheld from the model, but the requests inside a flagged message are only analyzed if you choose "Include anyway", and the other requests are then not re-judged. Withholding does not stop you reading the message yourself.
 - **Promise check can be wrong.** Compare gave a false positive on one of our own threads before we added a sentence to its instructions, and the quoted passage can include neighbouring messages. The check covers conflicts with the contract only, with one positive and one benign golden case behind it.
 - **Governing clauses are estimates.** Rerank sometimes says "No clause covers this request" for a request the contract clearly cares about (every request in the Fitness sample), and its best clause can be only loosely related (the Pushy sample's "make the hero photo bigger" matched the photography exclusion at 53%).
 - **Privacy masking can miss data.** Protect found only first names in our synthetic threads, so the recorded packs show little; detection can miss sensitive data, and the masked text still needs a human review before it is shared.
